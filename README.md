@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+반도체·AI 뉴스 자동 요약: https://semi-news.pages.dev
 <!--
 **solmaru/solmaru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
